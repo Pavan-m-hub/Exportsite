@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kadhiraja Exports | Precision Polymer Components for Global Buyers</title>
+<meta name="description" content="Indian exporter of precision-molded polymer end caps, levelers, trim caps and nylon spacers for furniture manufacturers and industrial buyers worldwide.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cg fill='%230F2942'%3E%3Cpath d='M11 30V13a4 4 0 0 1 8 0V30z'/%3E%3Crect x='2' y='33' width='36' height='4'/%3E%3Cpath d='M19 21 30 7M20.5 19.5 30 31' stroke='%230F2942' stroke-width='4' fill='none'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* ============ DESIGN TOKENS ============ */
+:root{--ink:#0A1626;--navy:#0F2942;--navy2:#16395c;--brass:#C8A24A;--brass2:#E0BE6A;
+--bg:#F3F4F6;--paper:#fff;--text:#141a22;--mute:#566074;--line:#E1E4EA;--dmute:#9fb0c5;
+--disp:'Bricolage Grotesque','Plus Jakarta Sans',system-ui,sans-serif;--sans:'Plus Jakarta Sans',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font:16px/1.65 var(--sans);color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased}
+[hidden]{display:none!important}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+h1,h2,h3,h4{font-family:var(--disp);line-height:1.1;letter-spacing:-.025em}
+h2{font-size:clamp(30px,3.8vw,46px);font-weight:700;max-width:19ch}
+.lead{color:var(--mute);max-width:58ch;margin-top:16px}
+.tag{font:500 12px var(--mono);letter-spacing:.06em;color:var(--navy);text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;font:600 14px var(--sans);border:1px solid var(--navy);cursor:pointer;transition:background .2s,color .2s,transform .2s;border-radius:2px}
+.btn.p{background:var(--navy);color:#fff}.btn.p:hover{background:var(--navy2)}
+.btn.s{color:var(--navy);background:transparent}.btn.s:hover{background:var(--navy);color:#fff}
+.btn.b{background:var(--brass);border-color:var(--brass);color:var(--ink)}.btn.b:hover{background:var(--brass2);transform:translateY(-1px)}
+.btn.g{color:#fff;border-color:rgba(255,255,255,.35);background:transparent}.btn.g:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+/* ============ NAV ============ */
+nav{position:sticky;top:0;z-index:60;background:rgba(10,22,38,.9);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08);color:#fff}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.lg{flex:none;color:#fff;--lk:#0A1626}.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.14em;font-size:14px}
+.menu{display:flex;gap:30px;align-items:center;font-size:14px;font-weight:500;color:var(--dmute)}
+.menu a:hover{color:#fff}.menu .btn{padding:10px 18px;color:var(--ink)}.menu .btn:hover{color:var(--ink)}
+#burger{display:none;background:none;border:1px solid rgba(255,255,255,.25);padding:8px 12px;font:600 13px var(--sans);color:#fff;cursor:pointer}
+/* ============ HERO (dark, 3D) ============ */
+.hero{background:radial-gradient(1100px 600px at 78% 40%,#16395c 0%,#0d2036 45%,#0A1626 100%);color:#fff;padding:56px 0 72px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.hero .tag{color:var(--brass2)}
+.hero h1{font-size:clamp(40px,5.4vw,70px);font-weight:800;margin:20px 0 22px;letter-spacing:-.035em}
+.hero .lead{font-size:17.5px;color:var(--dmute)}.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.reg{margin-top:30px;font-size:12px;color:var(--dmute);padding-top:18px;border-top:1px solid rgba(255,255,255,.14);max-width:520px}
+.stage3d{position:relative;aspect-ratio:1/1.04;width:100%;max-width:600px;margin-left:auto}
+.stage3d .floor{position:absolute;left:-30%;right:-30%;bottom:-2%;height:46%;background-image:linear-gradient(rgba(200,162,74,.26) 1px,transparent 1px),linear-gradient(90deg,rgba(200,162,74,.26) 1px,transparent 1px);background-size:52px 52px;transform:perspective(520px) rotateX(66deg);transform-origin:50% 100%;-webkit-mask-image:linear-gradient(to top,#000 10%,transparent 85%);mask-image:linear-gradient(to top,#000 10%,transparent 85%)}
+.stage3d .glow{position:absolute;inset:8% 10%;background:radial-gradient(circle at 50% 55%,rgba(200,162,74,.18),transparent 62%)}
+#c3d{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab}#c3d:active{cursor:grabbing}
+.fb{position:absolute;inset:10%;width:80%;height:80%;object-fit:contain;filter:drop-shadow(0 30px 30px rgba(0,0,0,.5))}
+.pin{position:absolute;left:0;top:0;pointer-events:none;opacity:0;transition:opacity .8s}.pin.on{opacity:1}
+.pin i{position:absolute;width:9px;height:9px;border-radius:50%;background:var(--brass);box-shadow:0 0 0 4px rgba(200,162,74,.25);left:-4px;top:-4px}
+.pin::before{content:"";position:absolute;left:5px;top:0;width:28px;height:1px;background:rgba(224,190,106,.75)}
+.pin span{position:absolute;left:38px;top:-11px;white-space:nowrap;font:500 12px var(--mono);color:#e9eef5}
+.hint{position:absolute;left:50%;top:4%;transform:translateX(-50%);font:500 11.5px var(--mono);color:var(--dmute);letter-spacing:.04em;display:flex;align-items:center;gap:8px;transition:opacity .6s;pointer-events:none;white-space:nowrap}
+.hint svg{width:18px;height:18px;stroke:var(--brass2);fill:none;stroke-width:1.6}
+.spec{position:absolute;left:0;top:4%;background:rgba(10,22,38,.72);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.14);color:#fff;padding:16px 20px;min-width:230px;pointer-events:none}
+.spec div{display:flex;justify-content:space-between;gap:28px;padding:5px 0;font-size:13px;color:var(--dmute)}
+.spec b{font:500 13px var(--mono);color:#fff}
+/* ============ STRIP ============ */
+.stats{background:var(--ink);color:#fff;padding:0;border-top:1px solid rgba(255,255,255,.08)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.stats div{padding:30px 24px;border-left:1px solid rgba(255,255,255,.1)}.stats div:first-child{border:0;padding-left:0}
+.stats b{display:block;font:500 28px var(--mono);color:var(--brass2)}.stats span{font-size:13px;color:var(--dmute)}
+/* ============ CAPABILITIES ============ */
+.caps{display:grid;grid-template-columns:repeat(4,1fr);margin-top:48px;border:1px solid var(--line);background:var(--paper);box-shadow:0 30px 60px -40px rgba(15,41,66,.35)}
+.cap{padding:32px 26px;border-left:1px solid var(--line)}.cap:first-child{border:0}
+.cap svg{width:30px;height:30px;stroke:var(--navy);fill:none;stroke-width:1.5;margin-bottom:22px}
+.cap h3{font-size:18px;margin-bottom:10px}.cap p{font-size:14.5px;color:var(--mute)}
+/* ============ PRODUCTS (dark, categorised) ============ */
+.prod{background:radial-gradient(900px 500px at 15% 0,#12304d 0,transparent 60%),var(--ink);color:#fff;padding:96px 0 40px}
+.prod .tag{color:var(--brass2)}.prod h2{color:#fff}.prod .lead{color:var(--dmute)}
+#tabs{position:sticky;top:68px;z-index:40;display:flex;gap:6px;overflow-x:auto;margin-top:40px;padding:10px 0;background:rgba(10,22,38,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.1);scrollbar-width:none}
+#tabs::-webkit-scrollbar{display:none}
+#tabs a{flex:none;padding:10px 16px;font:500 13.5px var(--sans);color:var(--dmute);border:1px solid transparent;border-radius:2px;white-space:nowrap;transition:color .2s,border-color .2s}
+#tabs a b{font:500 11px var(--mono);margin-left:8px;color:var(--brass2)}
+#tabs a:hover{color:#fff}#tabs a.on{color:#fff;border-color:rgba(200,162,74,.6);background:rgba(200,162,74,.08)}
+.cat{display:grid;grid-template-columns:290px 1fr;gap:48px;padding:64px 0;border-bottom:1px solid rgba(255,255,255,.08);scroll-margin-top:128px}
+.cat:last-of-type{border-bottom:0}
+.cat-h{position:sticky;top:140px;align-self:start}
+.cat-h .n{font:500 12px var(--mono);color:var(--brass2);letter-spacing:.05em}
+.cat-h h3{font-size:clamp(28px,3vw,38px);font-weight:700;margin:10px 0 14px}
+.cat-h p{color:var(--dmute);font-size:15px}
+.cat-h ul{list-style:none;padding:0;margin-top:22px;font-size:13.5px;color:var(--dmute)}
+.cat-h li{padding:9px 0;border-top:1px solid rgba(255,255,255,.1);display:flex;justify-content:space-between;gap:12px}
+.cat-h li b{font:500 12px var(--mono);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-content:start}
+.subl{font:600 11.5px var(--sans);color:var(--dmute);margin-bottom:6px;letter-spacing:.01em}
+.sub{grid-column:1/-1;display:flex;align-items:center;gap:16px;font:600 14px var(--sans);color:#fff;margin-top:14px}
+.sub:first-child{margin-top:0}.sub::after{content:"";flex:1;height:1px;background:rgba(255,255,255,.12)}
+.sub span{font:500 11.5px var(--mono);color:var(--dmute)}
+.card{position:relative;background:linear-gradient(#142a43,#0e1e32);border:1px solid rgba(255,255,255,.09);display:flex;flex-direction:column;border-radius:4px;transform-style:preserve-3d;transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .45s cubic-bezier(.2,.8,.2,1),border-color .3s,box-shadow .3s}
+.card.mv{transition:transform .06s linear,border-color .3s,box-shadow .3s}
+.card:hover{border-color:rgba(200,162,74,.55);box-shadow:0 34px 50px -26px rgba(0,0,0,.75)}
+.shot{all:unset;box-sizing:border-box;display:block;position:relative;aspect-ratio:4/3;cursor:zoom-in;transform-style:preserve-3d;
+background:radial-gradient(ellipse 75% 70% at 50% 42%,#9aa9bd 0%,#62758f 48%,#2a3c55 100%);border-radius:3px 3px 0 0}
+.shot::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.34),transparent 52%);border-radius:inherit}
+.card:hover .shot::before{opacity:1}
+.shot .sh{position:absolute;left:50%;bottom:11%;width:46%;height:9%;transform:translateX(-50%);background:radial-gradient(ellipse at center,rgba(5,10,18,.6),transparent 70%);filter:blur(4px)}
+.shot img{position:absolute;inset:12% 14% 16% 14%;width:72%;height:72%;object-fit:contain;filter:drop-shadow(0 16px 14px rgba(5,10,18,.45));transform:translateZ(46px);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.card:hover .shot img{transform:translateZ(72px) scale(1.05)}
+.shot .code{position:absolute;top:12px;left:12px;background:rgba(10,22,38,.88);color:var(--brass2);font:500 11px var(--mono);padding:4px 8px;transform:translateZ(20px);z-index:2}
+.shot .zoom{position:absolute;right:12px;bottom:12px;font:500 11px var(--mono);color:#fff;background:rgba(10,22,38,.7);padding:4px 9px;opacity:0;transition:opacity .25s;transform:translateZ(20px)}
+.card:hover .zoom,.shot:focus-visible .zoom{opacity:1}
+.card .body{padding:20px 20px 18px;display:flex;flex-direction:column;flex:1;transform:translateZ(0)}
+.card h4{font-size:16px;line-height:1.3;font-weight:600;letter-spacing:-.01em;margin-bottom:8px}
+.card .sp{font-size:12.5px;color:var(--brass2);margin-bottom:6px}
+.card .meta{font:400 11.5px var(--mono);color:var(--dmute);margin-bottom:16px}
+.card .q{margin-top:auto;font-weight:600;font-size:13.5px;color:#fff;border:1px solid rgba(255,255,255,.2);background:transparent;text-align:center;cursor:pointer;padding:10px 12px;border-radius:2px;transition:background .2s,border-color .2s}
+.card .q:hover{border-color:var(--brass);background:rgba(200,162,74,.1)}
+.card .q.on{background:var(--brass);border-color:var(--brass);color:var(--ink)}
+.note{margin:36px 0 0;padding:18px 22px;border-left:3px solid var(--brass);background:rgba(255,255,255,.04);font-size:14px;color:var(--dmute)}
+#pill{position:fixed;right:20px;bottom:20px;z-index:70;display:none;align-items:center;gap:10px;background:var(--brass);color:var(--ink);padding:13px 20px;font:600 14px var(--sans);box-shadow:0 18px 36px -12px rgba(0,0,0,.55);border-radius:2px}
+#pill.on{display:flex}#pill b{font:500 13px var(--mono);background:var(--ink);color:var(--brass2);padding:2px 8px}
+#pill.bump{animation:bump .35s}@keyframes bump{50%{transform:scale(1.08)}}
+/* ============ LIGHTBOX ============ */
+#lb{position:fixed;inset:0;z-index:100;background:rgba(5,10,18,.88);backdrop-filter:blur(6px);display:none;place-items:center;padding:20px}#lb.on{display:grid}
+.lbin{display:grid;grid-template-columns:1.5fr 1fr;width:min(1040px,100%);max-height:92vh;background:var(--ink);border:1px solid rgba(255,255,255,.12);position:relative;color:#fff}
+.lbs{aspect-ratio:1;min-height:320px;position:relative;background:radial-gradient(ellipse 75% 70% at 50% 45%,#a5b3c6 0%,#667a95 50%,#2a3c55 100%);perspective:1100px;overflow:hidden;cursor:grab;display:grid;place-items:center}
+.lbs img{max-width:78%;max-height:78%;object-fit:contain;filter:drop-shadow(0 28px 24px rgba(5,10,18,.5));transition:transform .15s linear;transform:rotateX(var(--lx,0deg)) rotateY(var(--ly,0deg))}
+.lbs.photo img{max-width:100%;max-height:100%;width:100%;height:100%;filter:none;transform:none}
+.lbi{padding:34px 30px;display:flex;flex-direction:column;gap:12px}
+.lbi .code{font:500 12px var(--mono);color:var(--brass2)}.lbi h3{font-size:24px;font-weight:700}.lbi p{color:var(--dmute);font-size:14px}
+.seg{display:flex;border:1px solid rgba(255,255,255,.2);margin-top:6px;width:max-content}
+.seg button{background:none;border:0;padding:9px 14px;font:500 12.5px var(--sans);color:var(--dmute);cursor:pointer}.seg button.on{background:var(--brass);color:var(--ink)}
+.lbnav{margin-top:auto;display:flex;gap:10px}.lbnav button{flex:1}
+.x{position:absolute;top:10px;right:10px;z-index:3;width:38px;height:38px;border:1px solid rgba(255,255,255,.25);background:rgba(10,22,38,.7);color:#fff;font-size:16px;cursor:pointer}
+/* ============ PACKAGING ============ */
+.pack{background:var(--paper);border-block:1px solid var(--line)}
+.pack .two{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.pack ul{list-style:none;padding:0;margin-top:28px}
+.pack li{padding:14px 0;border-top:1px solid var(--line);display:flex;gap:16px;font-size:15px}
+.pack li b{min-width:130px;font-weight:600}.pack li span{color:var(--mute)}
+.cscene{height:420px;background:radial-gradient(ellipse at 50% 60%,#fff 0,#e6e9ef 70%);border:1px solid var(--line);display:grid;place-items:center;perspective:1100px;position:relative;cursor:grab;overflow:hidden;touch-action:pan-y}
+.cscene small{position:absolute;left:18px;bottom:14px;font:500 11.5px var(--mono);color:var(--mute)}
+.cscene .gd{position:absolute;left:0;right:0;bottom:0;height:46%;background-image:linear-gradient(rgba(15,41,66,.1) 1px,transparent 1px),linear-gradient(90deg,rgba(15,41,66,.1) 1px,transparent 1px);background-size:36px 36px;transform:perspective(500px) rotateX(62deg);transform-origin:50% 100%;-webkit-mask-image:linear-gradient(to top,#000 10%,transparent 90%);mask-image:linear-gradient(to top,#000 10%,transparent 90%)}
+.carton{--w:225px;--d:175px;--h:150px;position:relative;width:var(--w);height:var(--h);transform-style:preserve-3d;transform:rotateX(-24deg) rotateY(-32deg)}
+.carton>div{position:absolute;backface-visibility:hidden;background:#c9985f;border:1px solid rgba(70,40,10,.35);display:grid;place-items:center}
+.cf{width:var(--w);height:var(--h);transform:translateZ(calc(var(--d)/2));background:linear-gradient(#cfa06a,#bf8d55)!important}
+.cb{width:var(--w);height:var(--h);transform:rotateY(180deg) translateZ(calc(var(--d)/2));background:#b98850!important}
+.cr{width:var(--d);height:var(--h);left:calc((var(--w) - var(--d))/2);transform:rotateY(90deg) translateZ(calc(var(--w)/2));background:#b5834b!important}
+.cl{width:var(--d);height:var(--h);left:calc((var(--w) - var(--d))/2);transform:rotateY(-90deg) translateZ(calc(var(--w)/2));background:#b5834b!important}
+.ct{width:var(--w);height:var(--d);top:calc((var(--h) - var(--d))/2);transform:rotateX(90deg) translateZ(calc(var(--h)/2));background:#d8ac76!important}
+.cd{width:var(--w);height:var(--d);top:calc((var(--h) - var(--d))/2);transform:rotateX(-90deg) translateZ(calc(var(--h)/2))}
+.ct::after{content:"";position:absolute;left:46%;width:8%;top:0;bottom:0;background:rgba(236,224,200,.75)}
+.lab{background:#fff;color:#141a22;padding:9px 11px;font:500 8.5px/1.5 var(--mono);width:74%;text-align:left;box-shadow:0 1px 2px rgba(0,0,0,.25)}
+.lab b{display:block;font:800 10px var(--sans);letter-spacing:.14em;margin-bottom:3px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:72px;counter-reset:s}
+.step{padding:26px 24px 0 0;border-top:2px solid var(--navy);position:relative}
+.step::before{counter-increment:s;content:"0" counter(s);font:500 13px var(--mono);color:var(--navy)}
+.step h3{font-size:17px;margin:10px 0 8px}.step p{font-size:14px;color:var(--mute)}
+/* ============ RFQ ============ */
+.rfq .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px}
+.contact li{list-style:none;padding:16px 0;border-top:1px solid var(--line);font-size:15px}
+.contact li small{display:block;color:var(--mute);font-size:12.5px}
+.contact{padding:0;margin-top:30px}
+form{background:var(--paper);border:1px solid var(--line);padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:18px;box-shadow:0 40px 70px -50px rgba(15,41,66,.45)}
+label{font-size:13px;font-weight:600;display:block}.full{grid-column:1/-1}
+input,textarea,select{width:100%;margin-top:6px;padding:12px 14px;font:15px var(--sans);border:1px solid #cfd3db;background:var(--bg);color:var(--text);border-radius:0}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--navy);background:#fff}
+.err{color:#b42318;font-size:12px;font-weight:500;display:none;margin-top:4px}.bad .err{display:block}.bad input,.bad textarea{border-color:#b42318}
+#basket{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;min-height:30px}
+#basket i{font:500 12px var(--mono);font-style:normal;background:var(--navy);color:#fff;padding:5px 10px;cursor:pointer}
+#basket em{font-size:13px;color:var(--mute)}
+.ok{display:none;text-align:center;padding:48px 20px;grid-column:1/-1}.ok h3{font-size:24px;margin-bottom:10px}
+/* ============ FOOTER ============ */
+footer{background:var(--ink);color:#c5c9d2;padding:56px 0 32px;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
+footer .brand{color:#fff}footer .l{display:flex;gap:22px;flex-wrap:wrap}
+.copy{width:100%;border-top:1px solid #1d2b3d;padding-top:24px;margin-top:16px;font-size:12.5px;color:#8a909c}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.shot img,#pill{transition:none;animation:none}}
+/* ============ RESPONSIVE ============ */
+@media(max-width:1100px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:960px){
+section{padding:68px 0}.hero .wrap,.pack .two,.rfq .wrap{grid-template-columns:1fr;gap:44px}
+.stage3d{margin:0 auto;max-width:520px}
+.caps,.stats .wrap,.steps{grid-template-columns:1fr 1fr}.cap:nth-child(3){border-left:0}
+.cat{grid-template-columns:1fr;gap:28px;padding:48px 0}.cat-h{position:static}
+.step{padding-bottom:18px}
+#burger{display:block}.menu{display:none;position:absolute;top:68px;left:0;right:0;background:var(--ink);flex-direction:column;align-items:flex-start;padding:20px 24px;border-bottom:1px solid rgba(255,255,255,.1)}.menu.open{display:flex}
+.lbin{grid-template-columns:1fr;overflow:auto}.lbs{aspect-ratio:4/3;min-height:0}
+}
+@media(max-width:600px){.grid,.caps,.steps,form{grid-template-columns:1fr}.cap{border-left:0;border-top:1px solid var(--line)}.stats .wrap{grid-template-columns:1fr 1fr}.pin{display:none}.spec{min-width:0;left:8px}.cscene{height:340px}.carton{--w:180px;--d:140px;--h:120px}}
+</style>
+</head>
+<body>
+<!-- ===== BRAND MARK: the letter K built as a Shiva linga =====
+     The K's vertical stem is a linga (domed pillar, three fine tripundra lines) rising from a stepped pedestal (peetham);
+     the two arms complete the K. Reused in nav, hero watermark and footer via <use href="#kmark"> -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="kmark" viewBox="0 0 40 40">
+  <path d="M19 21 30.5 6.5M20.5 19.5 30.5 31" stroke="currentColor" stroke-width="4" fill="none"/>
+  <path d="M11 30V13a4 4 0 0 1 8 0V30z" fill="currentColor"/>
+  <path d="M11 15.5h8M11 18.5h8M11 21.5h8" stroke="var(--lk,#F8F7F4)" stroke-width="1"/>
+  <rect x="6" y="30" width="28" height="3" fill="currentColor"/>
+  <rect x="2" y="33" width="36" height="4" rx="1" fill="currentColor"/>
+</symbol></svg>
+
+<!-- ================= NAVIGATION ================= -->
+<nav><div class="wrap">
+  <a class="brand" href="#top" aria-label="Kadhiraja Exports home">
+    <svg class="lg" width="36" height="36" aria-hidden="true"><use href="#kmark"/></svg>
+    KADHIRAJA EXPORTS</a>
+  <button id="burger" aria-expanded="false">Menu</button>
+  <div class="menu" id="menu">
+    <a href="#capabilities">Capabilities</a><a href="#products">Product Line (19 SKUs)</a><a href="#packaging">Packaging &amp; Export</a>
+    <a class="btn b" href="#rfq">Request Quote</a>
+  </div>
+</div></nav>
+
+<main id="top">
+<!-- ================= HERO ================= -->
+<header class="hero"><div class="wrap">
+  <div>
+    <span class="tag">B2B Industrial Polymer Exports • Shipping Worldwide</span>
+    <h1>Precision-molded polymer components, shipped to buyers worldwide.</h1>
+    <p class="lead">Nineteen molded SKUs for commercial and institutional furniture: leveling feet, tube caps, profile trim connectors, knobs and spacers. Consistent dimensions, one standard export carton, and direct sourcing from India's established manufacturing hubs, built for supply chains in any market that cannot afford surprises.</p>
+    <div class="cta"><a class="btn b" href="#rfq">Request Export Catalog &amp; Pricing</a><a class="btn g" href="#products">View 19-SKU Lineup</a></div>
+    <p class="mono reg">Quoted to any port · Europe · Middle East · Africa · Americas · Asia-Pacific</p>
+  </div>
+  <div class="stage3d" id="hero3d">
+    <div class="glow"></div><div class="floor"></div>
+    <img class="fb" src="images/cut/hero.webp" alt="Adjustable leveling foot with threaded stud" hidden>
+    <canvas id="c3d" aria-label="Interactive 3D model of an adjustable leveling foot. Drag to rotate." role="img"></canvas>
+    <div class="pin" data-a="0.42,2.75,0"><i></i><span>Threaded stud, M6 to M12</span></div>
+    <div class="pin" data-a="0.66,0.86,0"><i></i><span>Hex collar</span></div>
+    <div class="pin" data-a="1.42,0.3,0"><i></i><span>Molded base</span></div>
+    <div class="hint" id="hint"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4"/></svg>Drag to rotate</div>
+  </div>
+</div></header>
+
+<div class="stats"><div class="wrap">
+  <div><b>5</b><span>Product categories</span></div>
+  <div><b>19</b><span>Molded SKUs, one carton standard</span></div>
+  <div><b>∞</b><span>Destination ports, worldwide</span></div>
+  <div><b>CFR·CIF</b><span>Incoterms quoted per order</span></div>
+</div></div>
+
+<!-- ================= CAPABILITIES ================= -->
+<section id="capabilities"><div class="wrap">
+  <span class="tag">Capabilities</span>
+  <h2 style="margin-top:12px">Built for buyers who inspect before they approve.</h2>
+  <p class="lead">What an international procurement team checks first: tolerances, packing, paperwork and who answers the phone.</p>
+  <div class="caps">
+    <div class="cap"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="11"/><path d="M16 2v6M16 24v6M2 16h6M24 16h6"/></svg><h3>Precision molding &amp; tolerances</h3><p>Even wall thickness, accurate thread and fitment, and material grade confirmed per SKU and order.</p></div>
+    <div class="cap"><svg viewBox="0 0 32 32"><path d="M4 10 16 4l12 6v13l-12 6-12-6z"/><path d="M4 10l12 6 12-6M16 16v13"/></svg><h3>Export-ready cartonization</h3><p>One standard 45 × 35 × 30 cm master carton for predictable container loading and damage-free transit.</p></div>
+    <div class="cap"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="12"/><path d="M4 16h24M16 4c-5 6-5 18 0 24M16 4c5 6 5 18 0 24"/></svg><h3>Global export focus</h3><p>Clear export documentation and responsive communication across time zones, for importers and manufacturers in any market.</p></div>
+    <div class="cap"><svg viewBox="0 0 32 32"><path d="M5 9h22M5 16h22M5 23h14"/><path d="m23 21 3 3 4-5"/></svg><h3>Flexible commercial terms</h3><p>A clear path from sample to bulk, with FOB or CIF quotes matched to your order volume.</p></div>
+  </div>
+</div></section>
+
+<!-- ================= PRODUCTS ================= -->
+<section id="products" class="prod"><div class="wrap">
+  <span class="tag">Product Line</span>
+  <h2 style="margin-top:12px">Nineteen components. Five families.</h2>
+  <p class="lead">Browse by category, open any SKU for a closer look, and add it to your quote list. Selected SKUs carry straight into the RFQ form.</p>
+  <div id="tabs" role="navigation" aria-label="Product categories"></div>
+  <div id="cats"></div>
+  <p class="note">Exact CAD dimensions, tolerances and material datasheets are issued against a formal RFQ or sample request. Pricing is quoted per order volume, FOB or CIF.</p>
+</div></section>
+
+<!-- ================= PACKAGING ================= -->
+<section id="packaging" class="pack"><div class="wrap">
+  <div class="two">
+    <div>
+      <span class="tag">Packaging &amp; Export</span>
+      <h2 style="margin-top:12px">One carton standard, every SKU.</h2>
+      <p class="lead">A single master carton size keeps palletizing, container planning and warehouse receiving simple for both sides.</p>
+      <ul>
+        <li><b>Master carton</b><span class="mono">45 × 35 × 30 cm</span></li>
+        <li><b>Inner packing</b><span>Counted polybags per SKU, sealed against dust and moisture</span></li>
+        <li><b>Weight &amp; volume</b><span>Quantities per carton set to optimize container fill</span></li>
+        <li><b>Labeling</b><span>SKU code, HS code, quantity and lot on every carton face</span></li>
+      </ul>
+    </div>
+    <div class="cscene" id="cscene" aria-label="Interactive 3D master carton, 45 by 35 by 30 centimetres. Drag to rotate." role="img">
+      <div class="gd"></div>
+      <div class="carton" id="carton">
+        <div class="cf"><div class="lab"><b>KADHIRAJA EXPORTS</b>KE-MC-01 · MASTER CARTON<br>HS 3926.90.99<br>QTY ______ &nbsp; LOT ______</div></div>
+        <div class="cb"><div class="lab"><b>KADHIRAJA EXPORTS</b>45 × 35 × 30 cm<br>MADE IN INDIA</div></div>
+        <div class="cr"><div class="lab"><b>SKU</b>KE-__<br>HS 3926.90.99</div></div>
+        <div class="cl"><div class="lab"><b>SKU</b>KE-__<br>HS 3926.90.99</div></div>
+        <div class="ct"></div><div class="cd"></div>
+      </div>
+      <small>45 × 35 × 30 cm · drag to rotate</small>
+    </div>
+  </div>
+  <div class="steps">
+    <div class="step"><h3>Spec &amp; sample alignment</h3><p>Confirm SKUs, grades and dimensions; approve physical samples.</p></div>
+    <div class="step"><h3>CFR / CIF quotation</h3><p>Itemized quote by volume and destination port.</p></div>
+    <div class="step"><h3>Production &amp; carton packing</h3><p>Molding, inspection, counted packing in master cartons.</p></div>
+    <div class="step"><h3>Dispatch &amp; export docs</h3><p>Invoice, packing list, certificate of origin and shipping paperwork.</p></div>
+  </div>
+</div></section>
+
+<!-- ================= RFQ ================= -->
+<section id="rfq" class="rfq"><div class="wrap">
+  <div>
+    <span class="tag">Direct Export RFQ</span>
+    <h2 style="margin-top:12px">Send your requirement. Get a structured quote.</h2>
+    <ul class="contact">
+      <li><a href="mailto:sales@kadhirajaexports.com"><b>sales@kadhirajaexports.com</b></a><small>Export sales desk</small></li>
+      <li>Bengaluru / Coastal Karnataka, India<small>Operations base</small></li>
+      <li>Worldwide, any destination port<small>Markets served</small></li>
+      <li>SKU codes · monthly or per-order quantity · destination port/city · CFR or CIF<small>Please include in your request</small></li>
+    </ul>
+  </div>
+  <!--
+    FORM WIRING: set FORM_ENDPOINT in the script below to your Formspree URL (https://formspree.io/f/xxxx)
+    or Web3Forms (https://api.web3forms.com/submit, add your access_key). If left empty, the form opens the
+    buyer's email app pre-filled to sales@kadhirajaexports.com.
+  -->
+  <form id="f" novalidate>
+    <label>Company name<input name="company" required><span class="err">Enter your company name.</span></label>
+    <label>Your name &amp; role<input name="name" required><span class="err">Enter your name and role.</span></label>
+    <label class="full">Work email<input name="email" type="email" required><span class="err">Enter a valid work email.</span></label>
+    <label class="full">Destination country / port<input name="dest" required placeholder="e.g. Hamburg, Germany"><span class="err">Enter the destination.</span></label>
+    <div class="full"><label>SKUs in your quote list</label><div id="basket"></div></div>
+    <label class="full">Target quantities<textarea name="qty" rows="3" required placeholder="e.g. KE-04: 20,000 pcs / month"></textarea><span class="err">Add SKUs and target quantities.</span></label>
+    <label class="full">Notes / Incoterms<textarea name="notes" rows="2" placeholder="FOB or CIF, timelines, samples needed"></textarea></label>
+    <button class="btn p full" type="submit">Send RFQ</button>
+    <div class="ok" id="ok"><h3>RFQ received.</h3><p class="lead" style="margin:0 auto">We will reply from sales@kadhirajaexports.com with samples and a quotation.</p></div>
+  </form>
+</div></section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer><div class="wrap">
+  <div><div class="brand"><svg class="lg" width="36" height="36" aria-hidden="true"><use href="#kmark"/></svg>KADHIRAJA EXPORTS</div><p style="margin-top:10px"><a href="mailto:sales@kadhirajaexports.com">sales@kadhirajaexports.com</a></p></div>
+  <div class="l"><a href="#capabilities">Capabilities</a><a href="#products">Products</a><a href="#packaging">Packaging &amp; Export</a><a href="#rfq">Request Quote</a></div>
+  <div class="copy">© 2026 Kadhiraja Exports. Bengaluru / Coastal Karnataka, India.</div>
+</div></footer>
+
+<a id="pill" href="#rfq" aria-live="polite">Quote list <b id="pn">0</b> Review &amp; send</a>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="Product viewer">
+  <div class="lbin">
+    <button class="x" id="lbx" aria-label="Close">✕</button>
+    <div class="lbs" id="lbs"><img id="lbimg" alt=""></div>
+    <div class="lbi">
+      <span class="code" id="lbc"></span><h3 id="lbt"></h3><p id="lbp"></p>
+      <div class="seg" role="group" aria-label="View"><button data-v="cut" class="on">Studio view</button><button data-v="photo">Original photo</button></div>
+      <p class="mono" style="font-size:12px">HS 3926.90.99 · Carton 45×35×30 cm</p>
+      <button class="btn b" id="lbq">+ Quote this SKU</button>
+      <div class="lbnav"><button class="btn g" id="lbprev">← Previous</button><button class="btn g" id="lbnext">Next →</button></div>
+    </div>
+  </div>
+</div>
+
+<script src="js/three.min.js"></script>
+<script>
+/* ============ PRODUCT DATA (from the 19-item export catalog) ============
+   Categories and sub-categories follow the catalog PDF. Edit freely.
+   IMAGES: images/cut/KE-01.webp … KE-19.webp (transparent cut-outs) and images/KE-01.jpg … (original photos). */
+const CATS=[
+ {k:"L",name:"Leveling Feet",blurb:"Adjustable leveling feet and glides on threaded studs, plus insert sets for square tubing.",
+  subs:["Standard Leveling Feet","Hex-Collar Leveling Feet","Knurled Base Leveling Feet","Square Tube Leveler Sets"]},
+ {k:"T",name:"Profile Trim Connectors",blurb:"Corner, T-junction, inline and cross caps that finish skirting and profile joints.",
+  subs:["Corner Trim Caps","T-Junction Trim Caps","Inline Joint Trim Caps","Cross Trim Caps"]},
+ {k:"F",name:"Fasteners & Knobs",blurb:"T-head channel bolts and hand clamping knobs with threaded studs.",
+  subs:["T-Slot Channel Bolts","Hand Clamping Knobs"]},
+ {k:"E",name:"Tube End Caps",blurb:"Blanking plug inserts that close square and round tube ends.",
+  subs:["Square Tube End Caps","Round Tube End Caps"]},
+ {k:"S",name:"Spacers & Mounting Blocks",blurb:"Wedge mounting spacer blocks and angled connector blocks.",
+  subs:["Wedge Mounting Spacers"]}];
+// [category, sub-category, SKU, export description, size / spec]
+const P=[
+["F","T-Slot Channel Bolts","KE-01","T-Head Channel Bolt with Threaded Stud","75 mm"],
+["L","Standard Leveling Feet","KE-02","Adjustable Leveling Foot / Glide","M8 stud × 50 mm base"],
+["L","Hex-Collar Leveling Feet","KE-03","Adjustable Leveling Foot / Glide","M10 stud, hex-collar base"],
+["L","Knurled Base Leveling Feet","KE-04","Adjustable Leveling Foot / Glide","M12 stud, knurled base"],
+["L","Hex-Collar Leveling Feet","KE-05","Adjustable Leveling Foot / Glide","M8 stud, hex-collar base"],
+["F","T-Slot Channel Bolts","KE-06","T-Head Channel Bolt / Hammer-Head Bolt with Threaded Stud","32 mm"],
+["L","Knurled Base Leveling Feet","KE-07","Adjustable Leveling Foot / Glide","M6 stud, knurled base"],
+["F","Hand Clamping Knobs","KE-08","Star Clamping Knob / Six-Lobe Hand Knob","M6 threaded stud"],
+["L","Knurled Base Leveling Feet","KE-09","Adjustable Leveling Foot / Glide","M8 stud, knurled cross-slotted base"],
+["L","Square Tube Leveler Sets","KE-10","Square Tube Insert Adjustable Leveling Foot Set","50 × 50 mm, closed base"],
+["L","Square Tube Leveler Sets","KE-11","Square Tube Insert Adjustable Leveling Foot Set","40 × 40 mm, closed base"],
+["L","Square Tube Leveler Sets","KE-12","Square Tube Insert Adjustable Leveling Foot Set","50 × 50 mm, standard round base"],
+["E","Square Tube End Caps","KE-13","Square Tube End Cap / Blanking Plug Insert","25 × 25 mm"],
+["T","Corner Trim Caps","KE-14","90° Corner Trim Cap / Skirting Corner Connector","75 mm"],
+["T","T-Junction Trim Caps","KE-15","3-Way T-Junction Trim Cap / Skirting Profile T-Connector","50 mm"],
+["T","Inline Joint Trim Caps","KE-16","Inline Joint Trim Cap / Straight Splice Profile Connector","32 mm"],
+["T","Cross Trim Caps","KE-17","4-Way Cross Trim Cap / Skirting Profile Cross Connector","60 mm"],
+["E","Round Tube End Caps","KE-18","Round Tube End Cap / Blanking Plug Insert","19 mm"],
+["S","Wedge Mounting Spacers","KE-19","Wedge Mounting Spacer Block / Angled Connector Block","On request"]];
+const byId=Object.fromEntries(P.map(p=>[p[2],p]));
+const order=[];            // SKU order as displayed, for lightbox prev/next
+const sel=new Set();
+const $=s=>document.querySelector(s);
+
+/* ---------- render categories ---------- */
+const card=([c,sub,id,t,sp])=>`
+<article class="card" data-id="${id}">
+  <button class="shot" data-open="${id}" aria-label="View ${id} larger"><span class="code">${id}</span><i class="sh"></i>
+    <img src="images/cut/${id}.webp" alt="${t}, ${sp}" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true">Enlarge</span></button>
+  <div class="body"><p class="subl">${sub}</p><h4>${t}</h4><p class="sp mono">${sp}</p><p class="meta">HS 3926.90.99</p>
+  <button class="q" data-id="${id}">+ Quote this SKU</button></div>
+</article>`;
+$("#tabs").innerHTML=CATS.map(c=>`<a href="#cat-${c.k}" data-k="${c.k}">${c.name}<b>${P.filter(p=>p[0]===c.k).length}</b></a>`).join("");
+$("#cats").innerHTML=CATS.map(c=>{
+  const items=P.filter(p=>p[0]===c.k);
+  const body=c.subs.map(s=>{const it=items.filter(p=>p[1]===s);it.forEach(p=>order.push(p[2]));
+    return it.map(card).join("")}).join("");
+  const list=c.subs.map(s=>`<li>${s}<b>${items.filter(p=>p[1]===s).length}</b></li>`).join("");
+  return `<div class="cat" id="cat-${c.k}"><div class="cat-h"><span class="n">${items.length} SKUs</span><h3>${c.name}</h3><p>${c.blurb}</p><ul>${list}</ul></div><div class="grid">${body}</div></div>`}).join("");
+
+/* ---------- scroll-spy for category tabs ---------- */
+const tabs=[...document.querySelectorAll("#tabs a")];
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;
+  tabs.forEach(t=>{const on=t.dataset.k===e.target.id.slice(4);t.classList.toggle("on",on);
+    if(on){const bar=t.parentElement;bar.scrollTo({left:t.offsetLeft-24,behavior:"smooth"})}})}),
+  {rootMargin:"-35% 0px -60% 0px"});
+document.querySelectorAll(".cat").forEach(el=>spy.observe(el));
+
+/* ---------- 3D tilt on product cards (mouse only, motion-safe) ---------- */
+const rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const fine=matchMedia("(hover:hover) and (pointer:fine)").matches;
+if(fine&&!rm){
+  document.querySelectorAll(".card").forEach(c=>{
+    const shot=c.querySelector(".shot");let raf=0;
+    c.addEventListener("pointermove",e=>{
+      cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{
+        const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+        c.classList.add("mv");
+        c.style.setProperty("--ry",((x-.5)*14).toFixed(2)+"deg");
+        c.style.setProperty("--rx",((.5-y)*14).toFixed(2)+"deg");
+        const sr=shot.getBoundingClientRect();
+        shot.style.setProperty("--mx",((e.clientX-sr.left)/sr.width*100).toFixed(1)+"%");
+        shot.style.setProperty("--my",((e.clientY-sr.top)/sr.height*100).toFixed(1)+"%");
+      })});
+    c.addEventListener("pointerleave",()=>{cancelAnimationFrame(raf);c.classList.remove("mv");c.style.removeProperty("--rx");c.style.removeProperty("--ry")});
+  });
+}
+
+/* ---------- quote basket ---------- */
+const bk=$("#basket"),pill=$("#pill"),pn=$("#pn");
+function draw(){
+  bk.innerHTML=sel.size?[...sel].map(i=>`<i data-id="${i}" title="Remove">${i} ✕</i>`).join(""):"<em>None yet. Pick SKUs in the product grid.</em>";
+  document.querySelectorAll(".q").forEach(b=>{const on=sel.has(b.dataset.id);b.classList.toggle("on",on);b.textContent=on?"✓ In quote list":"+ Quote this SKU"});
+  pn.textContent=sel.size;pill.classList.toggle("on",sel.size>0);
+  pill.classList.remove("bump");void pill.offsetWidth;pill.classList.add("bump");
+  syncLb();
+}
+function toggle(id){sel.has(id)?sel.delete(id):sel.add(id);draw()}
+$("#cats").addEventListener("click",e=>{
+  const q=e.target.closest(".q");if(q){toggle(q.dataset.id);return}
+  const o=e.target.closest("[data-open]");if(o)openLb(o.dataset.open)});
+bk.onclick=e=>{const id=e.target.dataset.id;if(id){sel.delete(id);draw()}};
+
+/* ---------- lightbox ---------- */
+const lb=$("#lb"),lbs=$("#lbs"),lbimg=$("#lbimg");let cur=null,view="cut",lastFocus=null;
+function showLb(){const p=byId[cur];
+  lbimg.src=view==="cut"?`images/cut/${cur}.webp`:`images/${cur}.jpg`;lbimg.alt=`${p[3]}, ${p[4]}`;
+  lbs.classList.toggle("photo",view==="photo");
+  $("#lbc").textContent=cur;$("#lbt").textContent=p[3];$("#lbp").textContent=p[1]+" · "+p[4];
+  document.querySelectorAll(".seg button").forEach(b=>b.classList.toggle("on",b.dataset.v===view));syncLb()}
+function syncLb(){if(!cur)return;const on=sel.has(cur);$("#lbq").textContent=on?"✓ In quote list":"+ Quote this SKU"}
+function openLb(id){cur=id;view="cut";lastFocus=document.activeElement;showLb();lb.classList.add("on");$("#lbx").focus()}
+function closeLb(){lb.classList.remove("on");cur=null;lastFocus&&lastFocus.focus()}
+function step(d){const i=order.indexOf(cur);cur=order[(i+d+order.length)%order.length];showLb()}
+$("#lbx").onclick=closeLb;lb.addEventListener("click",e=>{if(e.target===lb)closeLb()});
+$("#lbq").onclick=()=>toggle(cur);$("#lbprev").onclick=()=>step(-1);$("#lbnext").onclick=()=>step(1);
+document.querySelector(".seg").onclick=e=>{const v=e.target.dataset.v;if(v){view=v;showLb()}};
+document.addEventListener("keydown",e=>{if(!lb.classList.contains("on"))return;
+  if(e.key==="Escape")closeLb();if(e.key==="ArrowLeft")step(-1);if(e.key==="ArrowRight")step(1)});
+if(!rm){
+  lbs.addEventListener("pointermove",e=>{if(view!=="cut")return;const r=lbs.getBoundingClientRect();
+    lbs.style.setProperty("--ly",(((e.clientX-r.left)/r.width-.5)*30).toFixed(1)+"deg");
+    lbs.style.setProperty("--lx",((.5-(e.clientY-r.top)/r.height)*22).toFixed(1)+"deg")});
+  lbs.addEventListener("pointerleave",()=>{lbs.style.setProperty("--lx","0deg");lbs.style.setProperty("--ly","0deg")});
+}
+draw();pill.classList.remove("on");
+
+/* ---------- form ---------- */
+const FORM_ENDPOINT=""; // paste Formspree / Web3Forms URL here
+const f=$("#f");
+f.onsubmit=async e=>{e.preventDefault();let ok=true;
+  f.querySelectorAll("[required]").forEach(i=>{const v=i.checkValidity()&&i.value.trim();i.parentElement.classList.toggle("bad",!v);if(!v)ok=false});
+  if(!ok)return;
+  const d=Object.fromEntries(new FormData(f));d.skus=[...sel].join(", ");
+  if(FORM_ENDPOINT){try{await fetch(FORM_ENDPOINT,{method:"POST",headers:{Accept:"application/json","Content-Type":"application/json"},body:JSON.stringify(d)})}catch(x){}}
+  else{location.href="mailto:sales@kadhirajaexports.com?subject="+encodeURIComponent("RFQ: "+d.company)+"&body="+encodeURIComponent(Object.entries(d).map(([k,v])=>k+": "+v).join("\n"))}
+  [...f.children].forEach(c=>c.style.display="none");$("#ok").style.display="block"};
+
+/* ---------- nav ---------- */
+const m=$("#menu"),b=$("#burger");
+b.onclick=()=>b.setAttribute("aria-expanded",m.classList.toggle("open"));
+m.onclick=e=>{if(e.target.tagName==="A")m.classList.remove("open")};
+
+/* ---------- 3D master carton (CSS 3D, drag to rotate) ---------- */
+(function(){
+  const sc=$("#cscene"),ct=$("#carton");let ry=-32,rx=-24,drag=false,lx=0,ly=0,last=performance.now(),idle=true;
+  const paint=()=>ct.style.transform=`rotateX(${rx}deg) rotateY(${ry}deg)`;
+  sc.addEventListener("pointerdown",e=>{drag=true;idle=false;lx=e.clientX;ly=e.clientY;sc.setPointerCapture(e.pointerId)});
+  sc.addEventListener("pointermove",e=>{if(!drag)return;ry+=(e.clientX-lx)*.6;rx=Math.max(-70,Math.min(10,rx-(e.clientY-ly)*.4));lx=e.clientX;ly=e.clientY;paint()});
+  sc.addEventListener("pointerup",()=>{drag=false;setTimeout(()=>idle=true,1800)});
+  let vis=false;new IntersectionObserver(es=>vis=es[0].isIntersecting).observe(sc);
+  (function tick(t){const dt=(t-last)/1000;last=t;if(!rm&&vis&&idle&&!drag){ry+=dt*14;paint()}requestAnimationFrame(tick)})(last);
+  paint();
+})();
+
+/* ---------- 3D hero: procedural leveling foot (three.js) ---------- */
+(function(){
+  const box=$("#hero3d"),cv=$("#c3d"),fb=box.querySelector(".fb");
+  const fallback=()=>{cv.style.display="none";fb.hidden=false;box.querySelectorAll(".pin,.hint").forEach(x=>x.style.display="none")};
+  if(!window.THREE)return fallback();
+  let R;try{R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true})}catch(e){return fallback()}
+  R.setPixelRatio(Math.min(devicePixelRatio,2));R.outputEncoding=THREE.sRGBEncoding;
+  R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=.95;
+  const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(28,1,.1,60);
+  cam.position.set(0,3.1,12);const look=new THREE.Vector3(0,1.85,0);cam.lookAt(look);
+
+  /* lighting (no env map needed: works on every GPU) */
+  scene.add(new THREE.HemisphereLight(0x9fb6d6,0x0a1626,.28));
+  const key=new THREE.DirectionalLight(0xffffff,.8);key.position.set(-4,8,6);scene.add(key);
+  const rim=new THREE.DirectionalLight(0xffd99a,.7);rim.position.set(5,4,-6);scene.add(rim);
+  const fill=new THREE.DirectionalLight(0x8fb4e8,.28);fill.position.set(6,2,6);scene.add(fill);
+
+  /* materials */
+  const plastic=new THREE.MeshPhongMaterial({color:0x161b23,specular:0x4a5666,shininess:40,side:THREE.DoubleSide});
+  const brass=new THREE.MeshPhongMaterial({color:0xa87f2a,specular:0xffe9b0,shininess:70});
+
+  /* parts */
+  const base=new THREE.Mesh(new THREE.LatheGeometry([[0,0],[1.5,0],[1.62,.05],[1.64,.16],[1.55,.28],[1.3,.44],[.95,.57],[.7,.64],[.66,.66],[0,.66]].map(p=>new THREE.Vector2(p[0],p[1])),72),plastic);
+  const collar=new THREE.Mesh(new THREE.CylinderGeometry(.66,.66,.36,6),plastic);collar.rotation.y=Math.PI/6;collar.position.y=.84;
+  const collarG=new THREE.Group();collarG.add(collar);
+  const stud=new THREE.Group();
+  const core=new THREE.Mesh(new THREE.CylinderGeometry(.34,.34,3,48),brass);core.position.y=1.5;stud.add(core);
+  class Helix extends THREE.Curve{constructor(r,h,n){super();this.r=r;this.h=h;this.n=n}
+    getPoint(t,o=new THREE.Vector3()){const a=t*this.n*Math.PI*2;return o.set(Math.cos(a)*this.r,t*this.h,Math.sin(a)*this.r)}}
+  const thread=new THREE.Mesh(new THREE.TubeGeometry(new Helix(.37,2.85,16),16*44,.062,6,false),brass);thread.position.y=.08;stud.add(thread);
+  stud.position.y=1.0;
+  const spin=new THREE.Group(),rig=new THREE.Group();spin.add(base,collarG,stud);rig.add(spin);rig.rotation.x=.12;scene.add(rig);
+
+  /* contact shadow */
+  const sc=document.createElement("canvas");sc.width=sc.height=128;const g=sc.getContext("2d"),gr=g.createRadialGradient(64,64,0,64,64,64);
+  gr.addColorStop(0,"rgba(0,0,0,.65)");gr.addColorStop(1,"rgba(0,0,0,0)");g.fillStyle=gr;g.fillRect(0,0,128,128);
+  const shadow=new THREE.Mesh(new THREE.PlaneGeometry(5.2,5.2),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(sc),transparent:true,depthWrite:false}));
+  shadow.rotation.x=-Math.PI/2;shadow.position.y=-.02;scene.add(shadow);
+
+  /* pins (projected once at final pose) */
+  const pins=[...box.querySelectorAll(".pin")];
+  function placePins(){rig.updateMatrixWorld(true);const W=box.clientWidth,H=box.clientHeight;
+    pins.forEach(p=>{const a=p.dataset.a.split(",").map(Number),v=new THREE.Vector3(...a).applyMatrix4(rig.matrixWorld).project(cam);
+      p.style.transform=`translate(${((v.x+1)/2*W).toFixed(1)}px,${((1-v.y)/2*H).toFixed(1)}px)`})}
+  function resize(){const w=box.clientWidth,h=box.clientHeight;if(!w||!h)return;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();placePins();draw1()}
+  new ResizeObserver(resize).observe(box);
+
+  /* assembly + idle spin + drag */
+  const ease=t=>1-Math.pow(1-t,3);let t0=performance.now(),yaw=.6,vel=0,drag=false,lx=0,vis=true,moved=false,pinsOn=false;
+  function pose(e){collarG.position.y=.9*(1-e);stud.position.y=1.0+2.4*(1-e);shadow.material.opacity=.35+.65*e;spin.rotation.y=yaw+(1-e)*3.5}
+  function draw1(){R.render(scene,cam)}
+  cv.addEventListener("pointerdown",e=>{drag=true;lx=e.clientX;vel=0;cv.setPointerCapture(e.pointerId)});
+  cv.addEventListener("pointermove",e=>{if(!drag)return;const d=(e.clientX-lx)*.012;yaw+=d;vel=d*60;lx=e.clientX;if(!moved){moved=true;$("#hint").style.opacity=0}if(rm)pose(1),draw1()});
+  const up=()=>drag=false;cv.addEventListener("pointerup",up);cv.addEventListener("pointercancel",up);
+  new IntersectionObserver(es=>vis=es[0].isIntersecting).observe(box);
+  let last=performance.now();
+  function loop(now){requestAnimationFrame(loop);const dt=Math.min((now-last)/1000,.05);last=now;if(!vis||document.hidden)return;
+    const e=rm?1:ease(Math.min(Math.max((now-t0-300)/2200,0),1));
+    if(!drag){yaw+=vel*dt;vel*=.94;if(!rm)yaw+=dt*.4}
+    pose(e);if(e>=1&&!pinsOn){pinsOn=true;pins.forEach(p=>p.classList.add("on"))}
+    draw1()}
+  resize();pose(rm?1:0);requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>
